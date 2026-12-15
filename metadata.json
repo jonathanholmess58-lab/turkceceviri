@@ -1,0 +1,6 @@
+{
+  "name": "SahaAltı — Canlı Spor Alt Yazı",
+  "description": "NBA, NBA 2K ve futbol oyuncu röportajları için terim uyumlu, düşük gecikmeli canlı Türkçe alt yazı ve yüzen pencere çevirmeni.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
